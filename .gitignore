@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+transcripts.tar.gz
+*.jsonl
+wallet.json
+*keypair*.json
+.env
